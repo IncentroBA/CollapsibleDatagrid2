@@ -1,5 +1,5 @@
 import "./ui/CollapsibleDatagridTwo.css";
-import { createElement, useEffect, useRef, useState } from "react";
+import {  useEffect, useRef, useState } from "react";
 
 export function CollapsibleDatagridTwo({ closeOnClick, contentWidgets, displayCompact, openByBoolean, ...rest }) {
     const style = rest.class || "";

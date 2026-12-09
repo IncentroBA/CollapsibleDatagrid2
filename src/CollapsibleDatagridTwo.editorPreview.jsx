@@ -1,4 +1,3 @@
-import { createElement } from "react";
 
 export function preview({ contentWidgets }) {
     const ContentRenderer = contentWidgets.renderer;
